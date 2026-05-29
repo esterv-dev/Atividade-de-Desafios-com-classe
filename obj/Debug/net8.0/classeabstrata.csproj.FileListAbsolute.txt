@@ -1,0 +1,14 @@
+C:\Users\486952624\Documents\classeabstrata\bin\Debug\net8.0\classeabstrata.exe
+C:\Users\486952624\Documents\classeabstrata\bin\Debug\net8.0\classeabstrata.deps.json
+C:\Users\486952624\Documents\classeabstrata\bin\Debug\net8.0\classeabstrata.runtimeconfig.json
+C:\Users\486952624\Documents\classeabstrata\bin\Debug\net8.0\classeabstrata.dll
+C:\Users\486952624\Documents\classeabstrata\bin\Debug\net8.0\classeabstrata.pdb
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\classeabstrata.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\classeabstrata.AssemblyInfoInputs.cache
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\classeabstrata.AssemblyInfo.cs
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\classeabstrata.csproj.CoreCompileInputs.cache
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\classeabstrata.dll
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\refint\classeabstrata.dll
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\classeabstrata.pdb
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\classeabstrata.genruntimeconfig.cache
+C:\Users\486952624\Documents\classeabstrata\obj\Debug\net8.0\ref\classeabstrata.dll
